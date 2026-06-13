@@ -13,6 +13,10 @@
 
 </div>
 
+> **声明：**
+> - 本 Skill 的文本 AI 写作痕迹检测部分参考了 [op7418/Humanizer-zh](https://github.com/op7418/humanizer-zh) 及其上游项目 [blader/humanizer](https://github.com/blader/humanizer)
+> - 原始 AI 写作特征指南来自维基百科的 [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)，由 WikiProject AI Cleanup 维护
+
 ---
 
 ## 背景
