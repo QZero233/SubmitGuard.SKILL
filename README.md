@@ -42,13 +42,13 @@ Submit Guard 的检查逻辑覆盖了从文件系统到文本内容的多个层�
 ### 方法一：通过 npx 一键安装（推荐）
 
 ```bash
-npx skills add https://github.com/qzero7/submit-guard.git
+npx skills add https://github.com/QZero233/SubmitGuard.SKILL.git
 ```
 
 ### 方法二：通过 Git 克隆
 
 ```bash
-git clone https://github.com/qzero7/submit-guard.git ~/.claude/skills/submit-guard
+git clone https://github.com/QZero233/SubmitGuard.SKILL.git ~/.claude/skills/submit-guard
 ```
 
 ### 方法三：手动安装
